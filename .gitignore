@@ -1,0 +1,10 @@
+# Secrets / local config — never commit these
+.env
+.env.local
+.env.*.local
+js/config.js
+# (js/config.js is generated on Vercel at build time from env vars;
+#  the placeholder in the repo has empty values. If you fill it in
+#  locally for testing, this line keeps it out of git.)
+node_modules/
+.DS_Store

@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>Nayab Collection — Premium Fashion Wear | Ladies Suits, Shoes &amp; More</title>
+    <meta name="description" content="Nayab Collection — premium fashion wear. Ladies suits, shoes, jewellery & more. Wear Your Elegance. Order on WhatsApp 03706047273." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --bg:#0a0908; --bg2:#100e0b; --panel:#161310; --panel2:#1d1913;
+        --line:rgba(201,162,75,.28); --line-soft:rgba(201,162,75,.14);
+        --gold:#c9a24b; --gold-2:#e8cd85; --gold-deep:#9a7a2e;
+        --ink:#f4ecda; --ink-dim:#cbbfa5; --ink-mute:#9a8d72;
+        --red:#e0655f; --green:#7fc97f;
+        --serif:"Cormorant Garamond",Georgia,serif;
+        --sans:"Jost",system-ui,sans-serif;
+        --script:"Great Vibes",cursive;
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.55;-webkit-font-smoothing:antialiased}
+      img{display:block;max-width:100%}
+      button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.5rem}
+      button{font-family:var(--sans);cursor:pointer}
+      a{color:var(--gold-2)}
+      h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0}
+      .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+      .gold{color:var(--gold)}
+      .script{font-family:var(--script);font-weight:400}
+
+      /* announcement */
+      .announce{background:linear-gradient(90deg,#0d0b08,#1c1609,#0d0b08);border-bottom:1px solid var(--line-soft);text-align:center;padding:8px 16px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2)}
+
+      /* header */
+      header{position:sticky;top:0;z-index:60;background:rgba(10,9,8,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-soft)}
+      .head-in{display:flex;align-items:center;gap:18px;padding:12px 0;flex-wrap:wrap}
+      .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+      .brand-mark{width:46px;height:46px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:1.55rem;color:var(--gold);position:relative;flex:none}
+      .brand-mark::after{content:"";position:absolute;inset:3px;border:1px solid var(--line-soft);border-radius:50%}
+      .brand-name{font-family:var(--serif);font-size:1.5rem;letter-spacing:.22em;line-height:1;color:var(--ink)}
+      .brand-name b{color:var(--gold);font-weight:700}
+      .brand-sub{font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:var(--ink-mute);margin-top:3px}
+      nav.main{display:flex;gap:4px;margin-left:8px;flex-wrap:wrap}
+      nav.main a{color:var(--ink-dim);text-decoration:none;font-size:.92rem;letter-spacing:.06em;padding:10px 12px;border-radius:6px;min-height:40px;display:inline-flex;align-items:center}
+      nav.main a:hover{color:var(--gold-2);background:rgba(201,162,75,.08)}
+      .head-actions{margin-left:auto;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+      .icon-btn{position:relative;background:none;border:1px solid transparent;color:var(--ink-dim);border-radius:8px;min-width:42px;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:6px 10px;font-size:.9rem}
+      .icon-btn:hover{color:var(--gold-2);border-color:var(--line-soft)}
+      .icon-btn svg{width:20px;height:20px;flex:none}
+      .count-badge{position:absolute;top:2px;right:2px;background:var(--gold);color:#141005;font-size:.68rem;font-weight:600;min-width:18px;height:18px;border-radius:9px;display:grid;place-items:center;padding:0 4px}
+      .admin-link{border:1px solid var(--line);color:var(--gold-2);border-radius:8px;padding:8px 14px;background:rgba(201,162,75,.06);font-size:.9rem;letter-spacing:.05em;min-height:42px}
+      .admin-link:hover{background:rgba(201,162,75,.16)}
+      .user-chip{display:none;align-items:center;gap:8px;color:var(--gold-2);font-size:.92rem;padding:6px 4px}
+      .user-chip.on{display:inline-flex}
+
+      /* hero */
+      .hero{position:relative;overflow:hidden;background:radial-gradient(1100px 500px at 85% -10%,rgba(201,162,75,.16),transparent 60%),var(--bg2);border-bottom:1px solid var(--line-soft)}
+      .hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:0;align-items:stretch}
+      .hero-copy{padding:72px 40px 72px 0;display:flex;flex-direction:column;justify-content:center}
+      .hero-eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.78rem;color:var(--gold);display:flex;align-items:center;gap:14px}
+      .hero-eyebrow::before{content:"";width:44px;height:1px;background:var(--gold)}
+      .hero h1{font-size:clamp(2.6rem,5.4vw,4.3rem);line-height:1.04;margin:18px 0 6px}
+      .hero h1 em{font-style:italic;color:var(--gold-2)}
+      .hero .script{font-size:clamp(1.9rem,3.4vw,2.6rem);color:var(--gold);margin:4px 0 14px}
+      .hero p.lede{color:var(--ink-dim);font-size:1.08rem;max-width:34rem;margin:0 0 28px}
+      .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+      .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:6px;padding:12px 26px;font-size:.98rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid var(--gold);min-height:48px;transition:background .2s,color .2s,transform .15s}
+      .btn-gold{background:var(--gold);color:#171106;font-weight:500}
+      .btn-gold:hover{background:var(--gold-2)}
+      .btn-ghost{background:transparent;color:var(--gold-2)}
+      .btn-ghost:hover{background:rgba(201,162,75,.12)}
+      .btn:active{transform:scale(.98)}
+      .hero-stats{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+      .hero-stats div b{display:block;font-family:var(--serif);font-size:1.6rem;color:var(--gold-2);font-weight:600}
+      .hero-stats div span{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-mute)}
+      .hero-img{position:relative;min-height:420px}
+      .hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%}
+      .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg2) 0%,transparent 26%),linear-gradient(0deg,rgba(10,9,8,.45),transparent 40%)}
+      .hero-tag{position:absolute;z-index:2;left:22px;bottom:22px;background:rgba(10,9,8,.82);border:1px solid var(--line);border-radius:10px;padding:12px 18px;backdrop-filter:blur(6px)}
+      .hero-tag b{font-family:var(--serif);font-size:1.15rem;color:var(--gold-2);display:block}
+      .hero-tag span{font-size:.82rem;color:var(--ink-dim)}
+
+      /* sections */
+      section{padding:64px 0}
+      .sec-head{text-align:center;max-width:640px;margin:0 auto 38px}
+      .sec-head .k{letter-spacing:.34em;text-transform:uppercase;font-size:.74rem;color:var(--gold)}
+      .sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:10px 0 8px}
+      .sec-head p{color:var(--ink-dim);margin:0}
+      .orn{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;color:var(--gold)}
+      .orn::before,.orn::after{content:"";width:64px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+      .orn::after{background:linear-gradient(90deg,var(--gold),transparent)}
+      .orn i{width:7px;height:7px;background:var(--gold);transform:rotate(45deg);display:block}
+
+      /* categories */
+      .cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+      .cat-card{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line-soft);cursor:pointer;min-height:300px;background:var(--panel)}
+      .cat-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+      .cat-card:hover img{transform:scale(1.05)}
+      .cat-card .shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,4,3,.88) 8%,rgba(5,4,3,.15) 55%)}
+      .cat-card .cc{position:absolute;left:0;right:0;bottom:0;padding:22px;text-align:center}
+      .cat-card h3{font-size:1.7rem;color:#fff}
+      .cat-card p{margin:2px 0 10px;color:var(--gold-2);font-size:.9rem;letter-spacing:.1em;text-transform:uppercase}
+      .cat-card span.link{color:var(--ink);font-size:.88rem;border-bottom:1px solid var(--gold);padding-bottom:2px}
+
+      /* shop toolbar */
+      .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:26px}
+      .chips{display:flex;gap:8px;flex-wrap:wrap}
+      .chip{border:1px solid var(--line);background:transparent;color:var(--ink-dim);border-radius:999px;padding:8px 18px;font-size:.92rem;min-height:40px}
+      .chip.on{background:var(--gold);color:#171106;border-color:var(--gold);font-weight:500}
+      .search-box{margin-left:auto;display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line-soft);border-radius:8px;padding:0 12px;min-height:44px;flex:1 1 220px;max-width:340px}
+      .search-box svg{width:18px;height:18px;color:var(--ink-mute);flex:none}
+      .search-box input{background:none;border:none;outline:none;color:var(--ink);font-family:var(--sans);font-size:.95rem;width:100%;min-height:42px}
+      .sort-sel{background:var(--panel);color:var(--ink);border:1px solid var(--line-soft);border-radius:8px;padding:0 10px;font-family:var(--sans);min-height:44px}
+
+      /* products */
+      .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+      .card{background:var(--panel);border:1px solid var(--line-soft);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+      .card:hover{border-color:var(--line);transform:translateY(-3px)}
+      .card .ph{position:relative;aspect-ratio:3/3.4;overflow:hidden;background:#0d0b09;cursor:pointer}
+      .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+      .card:hover .ph img{transform:scale(1.05)}
+      .badge{position:absolute;top:12px;left:12px;background:var(--gold);color:#171106;font-size:.72rem;font-weight:600;letter-spacing:.08em;padding:4px 10px;border-radius:4px;text-transform:uppercase;z-index:2}
+      .badge.new{background:#efe3c2}
+      .wish-btn{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;background:rgba(10,9,8,.72);border:1px solid var(--line-soft);color:var(--ink-dim);display:grid;place-items:center;z-index:2}
+      .wish-btn svg{width:19px;height:19px}
+      .wish-btn.on{color:#e0655f;border-color:rgba(224,101,95,.5)}
+      .wish-btn.on svg{fill:#e0655f}
+      .card .body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:5px;flex:1}
+      .card .cat{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+      .card h3{font-size:1.28rem;line-height:1.2;cursor:pointer}
+      .card h3:hover{color:var(--gold-2)}
+      .stars{color:var(--gold);font-size:.82rem;letter-spacing:2px}
+      .stars span{color:var(--ink-mute);letter-spacing:0;font-size:.8rem;margin-left:4px}
+      .price-row{display:flex;align-items:baseline;gap:10px;margin-top:2px}
+      .price{font-size:1.12rem;font-weight:500;color:var(--gold-2)}
+      .was{color:var(--ink-mute);text-decoration:line-through;font-size:.92rem}
+      .stock-note{font-size:.8rem;color:var(--ink-mute)}
+      .stock-note.low{color:#e8a15f}
+      .stock-note.out{color:var(--red)}
+      .card .actions{margin-top:auto;padding-top:10px;display:flex;gap:8px}
+      .add-btn{flex:1;background:transparent;border:1px solid var(--gold);color:var(--gold-2);border-radius:6px;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;min-height:44px}
+      .add-btn:hover:not(:disabled){background:var(--gold);color:#171106}
+      .add-btn:disabled{opacity:.4;cursor:not-allowed}
+      .quick-btn{border:1px solid var(--line-soft);background:var(--panel2);color:var(--ink-dim);border-radius:6px;padding:0 14px;min-height:44px}
+      .quick-btn:hover{color:var(--gold-2)}
+      .empty-note{text-align:center;color:var(--ink-mute);padding:44px 0;font-size:1.05rem}
+
+      /* perks */
+      .perks{background:var(--bg2);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+      .perk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+      .perk{text-align:center;padding:8px}
+      .perk .ic{width:56px;height:56px;margin:0 auto 12px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--gold)}
+      .perk .ic svg{width:24px;height:24px}
+      .perk h3{font-size:1.25rem;margin-bottom:4px}
+      .perk p{color:var(--ink-dim);font-size:.92rem;margin:0}
+
+      /* story / contact */
+      .story{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+      .story .frame{border:1px solid var(--line);border-radius:16px;padding:10px;background:var(--panel)}
+      .story .frame img{border-radius:10px;width:100%;height:440px;object-fit:cover;object-position:center 20%}
+      .story h2{font-size:2.3rem;margin-bottom:6px}
+      .story .script{font-size:2rem;color:var(--gold)}
+      .story p{color:var(--ink-dim)}
+      .contact-rows{margin-top:20px;display:grid;gap:12px}
+      .contact-rows div{display:flex;gap:12px;align-items:center;color:var(--ink-dim)}
+      .contact-rows svg{width:20px;height:20px;color:var(--gold);flex:none}
+      .contact-rows b{color:var(--ink);font-weight:500}
+
+      /* reviews */
+      .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+      .rev{background:var(--panel);border:1px solid var(--line-soft);border-radius:14px;padding:24px}
+      .rev .stars{font-size:.95rem}
+      .rev p{color:var(--ink-dim);margin:10px 0 14px;font-size:.98rem}
+      .rev b{font-family:var(--serif);font-size:1.1rem;color:var(--gold-2)}
+      .rev span{display:block;font-size:.82rem;color:var(--ink-mute)}
+
+      /* footer */
+      footer{background:#070605;border-top:1px solid var(--line-soft);padding:54px 0 26px}
+      .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px}
+      footer h4{font-family:var(--serif);font-size:1.25rem;color:var(--gold-2);margin:0 0 14px}
+      footer a{display:block;color:var(--ink-dim);text-decoration:none;padding:5px 0;font-size:.95rem}
+      footer a:hover{color:var(--gold-2)}
+      footer p{color:var(--ink-dim);font-size:.95rem}
+      .foot-bottom{border-top:1px solid var(--line-soft);margin-top:36px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--ink-mute);font-size:.86rem}
+
+      /* drawers & modals */
+      .scrim{position:fixed;inset:0;background:rgba(4,3,2,.7);backdrop-filter:blur(3px);z-index:80;opacity:0;pointer-events:none;visibility:hidden;transition:opacity .25s,visibility 0s .25s}
+      .scrim.on{opacity:1;pointer-events:auto;visibility:visible;transition:opacity .25s}
+      .drawer{position:fixed;top:0;right:0;height:100dvh;width:min(430px,100vw);background:var(--bg2);border-left:1px solid var(--line);z-index:90;transform:translateX(105%);visibility:hidden;transition:transform .3s ease,visibility 0s .3s;display:flex;flex-direction:column}
+      .drawer.on{transform:none;visibility:visible;transition:transform .3s ease}
+      .drawer header{position:static;background:var(--bg2);border-bottom:1px solid var(--line-soft);padding:18px 20px;display:flex;align-items:center;justify-content:space-between}
+      .drawer header h3{font-size:1.5rem}
+      .x-btn{background:none;border:1px solid var(--line-soft);color:var(--ink-dim);width:40px;height:40px;border-radius:8px;font-size:1.1rem;display:grid;place-items:center}
+      .drawer .items{flex:1;overflow-y:auto;padding:16px 20px;display:flex;flex-direction:column;gap:14px}
+      .bag-item{display:flex;gap:12px;background:var(--panel);border:1px solid var(--line-soft);border-radius:12px;padding:10px}
+      .bag-item img{width:74px;height:88px;object-fit:cover;border-radius:8px;flex:none}
+      .bag-item h4{font-family:var(--serif);font-size:1.08rem;margin:0;line-height:1.2}
+      .bag-item .meta{font-size:.82rem;color:var(--ink-mute)}
+      .bag-item .row{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+      .qty{display:inline-flex;align-items:center;border:1px solid var(--line-soft);border-radius:6px;overflow:hidden}
+      .qty button{width:36px;height:36px;background:var(--panel2);border:none;color:var(--gold-2);font-size:1.05rem;min-height:36px}
+      .qty span{min-width:30px;text-align:center}
+      .rm-btn{background:none;border:none;color:var(--red);font-size:.84rem;padding:6px;min-height:36px}
+      .drawer .foot{border-top:1px solid var(--line-soft);padding:18px 20px;display:grid;gap:10px}
+      .promo-row{display:flex;gap:8px}
+      .promo-row input{flex:1;background:var(--panel);border:1px solid var(--line-soft);border-radius:8px;color:var(--ink);padding:0 12px;font-family:var(--sans);text-transform:uppercase}
+      .promo-row button{border:1px solid var(--gold);background:transparent;color:var(--gold-2);border-radius:8px;padding:0 18px}
+      .tot-row{display:flex;justify-content:space-between;color:var(--ink-dim);font-size:.95rem}
+      .tot-row.grand{color:var(--ink);font-size:1.12rem;font-weight:500;border-top:1px dashed var(--line-soft);padding-top:10px}
+      .tot-row .free{color:var(--green)}
+      .promo-msg{font-size:.85rem;min-height:1.1em}
+      .promo-msg.ok{color:var(--green)} .promo-msg.err{color:var(--red)}
+
+      .modal{position:fixed;inset:0;z-index:95;display:none;place-items:center;padding:18px}
+      .modal.on{display:grid}
+      .modal .box{background:var(--bg2);border:1px solid var(--line);border-radius:16px;width:100%;max-width:520px;max-height:92dvh;overflow-y:auto;padding:28px;position:relative}
+      .modal .box.wide{max-width:860px}
+      .modal .x-btn{position:absolute;top:14px;right:14px}
+      .modal h3{font-size:1.8rem;margin-bottom:4px}
+      .modal .sub{color:var(--ink-dim);margin:0 0 18px;font-size:.95rem}
+      .field{margin-bottom:14px}
+      .field label{display:block;font-size:.84rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:6px}
+      .field input,.field select,.field textarea{width:100%;background:var(--panel);border:1px solid var(--line-soft);border-radius:8px;color:var(--ink);padding:10px 12px;font-family:var(--sans);font-size:1rem}
+      .field textarea{resize:vertical;min-height:74px}
+      .field input:focus,.field select:focus,.field textarea:focus{outline:1px solid var(--gold);border-color:var(--gold)}
+      .form-err{display:none;background:rgba(224,101,95,.12);border:1px solid rgba(224,101,95,.4);color:#f0a49f;border-radius:8px;padding:10px 12px;font-size:.92rem;margin-bottom:14px}
+      .form-err.on{display:block}
+      .tabs{display:flex;border:1px solid var(--line-soft);border-radius:8px;overflow:hidden;margin-bottom:20px}
+      .tabs button{flex:1;background:var(--panel);border:none;color:var(--ink-dim);font-size:.98rem;min-height:46px;letter-spacing:.04em}
+      .tabs button.on{background:var(--gold);color:#171106;font-weight:500}
+      .pay-opts{display:grid;gap:10px}
+      .pay-opt{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line-soft);border-radius:10px;padding:13px 14px;cursor:pointer;background:var(--panel)}
+      .pay-opt:has(input:checked){border-color:var(--gold);background:rgba(201,162,75,.07)}
+      .pay-opt input{margin-top:4px;accent-color:var(--gold);width:18px;height:18px}
+      .pay-opt b{display:block;font-weight:500}
+      .pay-opt span{font-size:.88rem;color:var(--ink-dim)}
+      .full{width:100%}
+      .qv-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+      .qv-grid img{border-radius:12px;width:100%;height:100%;max-height:460px;object-fit:cover}
+      .size-row{display:flex;gap:8px;flex-wrap:wrap}
+      .size-btn{border:1px solid var(--line-soft);background:var(--panel);color:var(--ink-dim);border-radius:8px;min-width:46px;padding:0 12px;min-height:42px}
+      .size-btn.on{border-color:var(--gold);color:var(--gold-2);background:rgba(201,162,75,.1)}
+      .confirm-hero{text-align:center;padding:10px 0 4px}
+      .confirm-hero .tick{width:70px;height:70px;border:1.5px solid var(--gold);border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;color:var(--gold)}
+      .confirm-hero .tick svg{width:32px;height:32px}
+
+      /* page views (account / checkout / admin) */
+      .pageview{position:fixed;inset:0;background:var(--bg);z-index:70;overflow-y:auto;display:none}
+      .pageview.on{display:block}
+      .pageview .pv-head{position:sticky;top:0;background:rgba(10,9,8,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line-soft);z-index:5}
+      .pageview .pv-head .wrap{display:flex;align-items:center;gap:14px;padding:14px 20px}
+      .pageview .pv-head h2{font-size:1.6rem}
+      .back-btn{background:none;border:1px solid var(--line);color:var(--gold-2);border-radius:8px;padding:8px 16px;min-height:42px}
+      .pv-body{padding:30px 0 70px}
+      .acct-grid{display:grid;grid-template-columns:300px 1fr;gap:22px;align-items:start}
+      .co-grid{display:grid;grid-template-columns:1fr 380px;gap:22px;align-items:start}
+      .panel{background:var(--panel);border:1px solid var(--line-soft);border-radius:14px;padding:22px}
+      .panel h3{font-size:1.4rem;margin-bottom:12px}
+      .order-card{border:1px solid var(--line-soft);border-radius:12px;padding:16px;margin-bottom:14px;background:var(--panel)}
+      .order-card .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+      .order-card .oid{font-weight:500;color:var(--gold-2)}
+      .status-pill{font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);color:var(--gold-2);border-radius:999px;padding:4px 12px}
+      .status-pill.delivered{border-color:rgba(127,201,127,.5);color:var(--green)}
+      .status-pill.cancelled{border-color:rgba(224,101,95,.5);color:var(--red)}
+      .order-lines{margin:10px 0;color:var(--ink-dim);font-size:.94rem}
+      .order-lines div{display:flex;justify-content:space-between;gap:10px}
+      .order-total{display:flex;justify-content:space-between;border-top:1px dashed var(--line-soft);padding-top:8px;font-weight:500}
+
+      /* admin */
+      .admin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+      .admin-tabs button{border:1px solid var(--line-soft);background:var(--panel);color:var(--ink-dim);border-radius:8px;padding:10px 18px;min-height:44px;font-size:.95rem}
+      .admin-tabs button.on{border-color:var(--gold);color:var(--gold-2);background:rgba(201,162,75,.09)}
+      .stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:22px}
+      .stat{background:var(--panel);border:1px solid var(--line-soft);border-radius:14px;padding:20px}
+      .stat b{font-family:var(--serif);font-size:2rem;color:var(--gold-2);display:block;line-height:1.1}
+      .stat span{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute)}
+      table{width:100%;border-collapse:collapse;font-size:.94rem}
+      th{text-align:left;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);padding:10px;border-bottom:1px solid var(--line)}
+      td{padding:12px 10px;border-bottom:1px solid var(--line-soft);color:var(--ink-dim);vertical-align:top}
+      td b{color:var(--ink);font-weight:500}
+      .tbl-wrap{overflow-x:auto}
+      select.status-sel{background:var(--panel2);color:var(--gold-2);border:1px solid var(--line-soft);border-radius:6px;padding:6px 8px;font-family:var(--sans);min-height:38px}
+      .mini-btn{border:1px solid var(--line-soft);background:var(--panel2);color:var(--ink-dim);border-radius:6px;padding:7px 12px;font-size:.86rem;min-height:38px}
+      .mini-btn:hover{color:var(--gold-2);border-color:var(--line)}
+      .mini-btn.danger{color:#f0a49f}
+      .mini-btn.danger:hover{border-color:rgba(224,101,95,.5)}
+      .ban-pill{font-size:.74rem;border-radius:999px;padding:3px 10px;border:1px solid rgba(224,101,95,.55);color:#f0a49f;text-transform:uppercase;letter-spacing:.06em}
+      .ok-pill{font-size:.74rem;border-radius:999px;padding:3px 10px;border:1px solid rgba(127,201,127,.45);color:var(--green);text-transform:uppercase;letter-spacing:.06em}
+      .admin-form{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+      .admin-form .full-row{grid-column:1/-1}
+      .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);background:#1d180e;border:1px solid var(--gold);color:var(--gold-2);border-radius:10px;padding:13px 22px;z-index:120;font-size:.97rem;opacity:0;transition:all .3s;max-width:92vw;text-align:center}
+      .toast.on{transform:translate(-50%,0);opacity:1}
+      .wa-float{position:fixed;right:18px;bottom:18px;z-index:65;width:58px;height:58px;border-radius:50%;background:#22a35a;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.5);border:none}
+      .wa-float svg{width:30px;height:30px;fill:#fff}
+
+      @media (max-width:1020px){
+        .grid{grid-template-columns:repeat(3,1fr)}
+        .perk-grid{grid-template-columns:repeat(2,1fr)}
+        .foot-grid{grid-template-columns:1fr 1fr}
+        .stat-grid{grid-template-columns:repeat(2,1fr)}
+      }
+      @media (max-width:760px){
+        .hero-in{grid-template-columns:1fr}
+        .hero-copy{padding:44px 0 30px}
+        .hero-img{min-height:340px;order:2}
+        .cat-grid{grid-template-columns:1fr}
+        .cat-card{min-height:230px}
+        .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+        .story{grid-template-columns:1fr}
+        .rev-grid{grid-template-columns:1fr}
+        .qv-grid{grid-template-columns:1fr}
+        .acct-grid{grid-template-columns:1fr}
+        .co-grid{grid-template-columns:1fr}
+        .admin-form{grid-template-columns:1fr}
+        .search-box{margin-left:0;max-width:none}
+        nav.main{order:3;width:100%;flex-wrap:wrap}
+        section{padding:46px 0}
+        .card .body{padding:12px}
+        .card h3{font-size:1.12rem}
+        .tbl-wrap{overflow-x:visible}
+        table,tbody,tr,td{display:block;width:100%}
+        thead{display:none}
+        tbody tr{border:1px solid var(--line-soft);border-radius:12px;padding:8px 4px;margin-bottom:12px;background:var(--panel2)}
+        td{border-bottom:none;padding:6px 10px}
+      }
+      @media (prefers-reduced-motion:reduce){
+        *{transition:none!important;animation:none!important}
+        html{scroll-behavior:auto}
+      }
+    </style>
+  </head>
+  <body>
+    <div id="supabaseBanner" style="display:none;background:#3a2c07;color:#f4ecda;text-align:center;padding:8px 16px;font-size:.88rem;border-bottom:1px solid rgba(201,162,75,.4)"></div>
+    <div class="announce" id="announceBar">Free delivery across Pakistan on orders over Rs 10,000 &nbsp;·&nbsp; Use code WELCOME10 for 10% off</div>
+
+    <header>
+      <div class="wrap head-in">
+        <a class="brand" href="#" onclick="goHome(event)">
+          <span class="brand-mark">N</span>
+          <span>
+            <span class="brand-name">NAYAB <b>COLLECTION</b></span>
+            <span class="brand-sub" style="display:block">Premium Fashion Wear</span>
+          </span>
+        </a>
+        <nav class="main">
+          <a href="#shop" onclick="filterCat('all')">Shop All</a>
+          <a href="#shop" onclick="filterCat('suits')">Ladies Suits</a>
+          <a href="#shop" onclick="filterCat('shoes')">Shoes</a>
+          <a href="#shop" onclick="filterCat('jewellery')">Jewellery</a>
+          <a href="#shop" onclick="filterCat('more')">&amp; More</a>
+          <a href="#story">Our Story</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="head-actions">
+          <span class="user-chip" id="userChip"></span>
+          <button class="icon-btn" id="accountBtn" onclick="onAccountClick()" aria-label="Account">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+            <span id="accountLabel">Sign In</span>
+          </button>
+          <button class="icon-btn" onclick="toggleWishlistView()" aria-label="Wishlist">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.6 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4c.9-1.3 2.3-2.4 4.3-2.4 3.4 0 5.3 3.6 3.7 6.7C19.5 16.4 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>
+            <span class="count-badge" id="wishCount" style="display:none">0</span>
+          </button>
+          <button class="icon-btn" onclick="openBag()" aria-label="Shopping bag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 8h14l-1.2 12.2a1.8 1.8 0 0 1-1.8 1.6H8a1.8 1.8 0 0 1-1.8-1.6L5 8z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>
+            <span class="count-badge" id="bagCount" style="display:none">0</span>
+          </button>
+          <button class="admin-link" onclick="openAdminGate()">Admin</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="storefront">
+      <!-- HERO -->
+      <div class="hero">
+        <div class="wrap hero-in">
+          <div class="hero-copy">
+            <div class="hero-eyebrow">Premium Fashion Wear</div>
+            <h1>Step into elegance, <em>wear your sophistication.</em></h1>
+            <div class="script">Wear Your Elegance</div>
+            <p class="lede">Hand-finished ladies suits, graceful shoes, and jewellery that catches the light — the Nayab Collection, where style meets sophistication.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-gold" href="#shop">Shop the Collection</a>
+              <a class="btn btn-ghost" href="https://wa.me/923706047273?text=Assalam-o-Alaikum!%20I%20want%20to%20ask%20about%20Nayab%20Collection%20products." target="_blank" rel="noopener">Order on WhatsApp</a>
+            </div>
+            <div class="hero-stats">
+              <div><b>Suits · Shoes</b><span>Jewellery &amp; More</span></div>
+              <div><b>JazzCash · EasyPaisa</b><span>Advance Payment</span></div>
+              <div><b>All Pakistan</b><span>Home Delivery</span></div>
+            </div>
+          </div>
+          <div class="hero-img">
+            <img src="assets/img-1879e780651d.webp" alt="Model wearing a black and gold embroidered Nayab Collection bridal outfit" />
+            <div class="hero-tag"><b>The Signature Edit</b><span>Black &amp; gold bridal — from Rs 24,999</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CATEGORIES -->
+      <section>
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="k">Shop by Category</div>
+            <h2>Three Ways to Shine</h2>
+            <div class="orn"><i></i></div>
+          </div>
+          <div class="cat-grid">
+            <div class="cat-card" onclick="filterCat('suits')" role="button" tabindex="0" aria-label="Shop ladies suits">
+              <img src="assets/img-6f2d656cdab7.jpg" alt="Embroidered ladies suit in soft mint green" loading="lazy" />
+              <div class="shade"></div>
+              <div class="cc"><p>Stitched &amp; Unstitched</p><h3>Ladies Suits</h3><span class="link">Shop now</span></div>
+            </div>
+            <div class="cat-card" onclick="filterCat('shoes')" role="button" tabindex="0" aria-label="Shop shoes">
+              <img src="assets/img-35514799db39.webp" alt="Hand-embroidered magenta and gold khussa shoes" loading="lazy" />
+              <div class="shade"></div>
+              <div class="cc"><p>Heels · Khussay · Juttis</p><h3>Shoes</h3><span class="link">Shop now</span></div>
+            </div>
+            <div class="cat-card" onclick="filterCat('jewellery')" role="button" tabindex="0" aria-label="Shop jewellery and more">
+              <img src="assets/img-c977465266be.webp" alt="Gold choker necklace and earrings set" loading="lazy" />
+              <div class="shade"></div>
+              <div class="cc"><p>Sets · Bags · Accessories</p><h3>Jewellery &amp; More</h3><span class="link">Shop now</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHOP -->
+      <section id="shop" style="padding-top:10px">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="k">The Collection</div>
+            <h2 id="shopTitle">All Products</h2>
+            <p id="shopSub">Every piece is checked by hand before it leaves our studio.</p>
+            <div class="orn"><i></i></div>
+          </div>
+          <div class="toolbar">
+            <div class="chips" id="catChips">
+              <button class="chip on" data-cat="all" onclick="filterCat('all')">All</button>
+              <button class="chip" data-cat="suits" onclick="filterCat('suits')">Ladies Suits</button>
+              <button class="chip" data-cat="shoes" onclick="filterCat('shoes')">Shoes</button>
+              <button class="chip" data-cat="jewellery" onclick="filterCat('jewellery')">Jewellery</button>
+              <button class="chip" data-cat="more" onclick="filterCat('more')">&amp; More</button>
+            </div>
+            <label class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <input id="searchInput" type="search" placeholder="Search suits, heels, sets…" oninput="renderProducts()" aria-label="Search products" />
+            </label>
+            <select class="sort-sel" id="sortSel" onchange="renderProducts()" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="low">Price: Low to High</option>
+              <option value="high">Price: High to Low</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </div>
+          <div class="grid" id="productGrid"></div>
+          <p class="empty-note" id="noResults" style="display:none">Nothing matches your search — try another word, or ask us on WhatsApp and we will find it for you.</p>
+        </div>
+      </section>
+
+      <!-- PERKS -->
+      <section class="perks" style="padding:44px 0">
+        <div class="wrap perk-grid">
+          <div class="perk">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5h.01M18 14.5h.01"/></svg></div>
+            <h3>Easy Advance Payment</h3><p>Pay easily via JazzCash, EasyPaisa or Bank Transfer — we share the details on WhatsApp after you order.</p>
+          </div>
+          <div class="perk">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h11v9H3zM14 11h4l3 3v3h-7z"/><circle cx="7" cy="19" r="1.8"/><circle cx="17" cy="19" r="1.8"/></svg></div>
+            <h3>Nationwide Delivery</h3><p>We deliver all over Pakistan — and delivery is free on every order over Rs 10,000.</p>
+          </div>
+          <div class="perk">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M8.5 10.5c.5 2.5 3.5 5.5 6 6l1.5-1.5 3 1c-.5 1.5-1.5 2-3 1.5C11 16 5.5 10.5 7 5.5 6.5 4 7 3 8.5 2.5l1 3z" transform="scale(.82) translate(2.4,2.4)"/></svg></div>
+            <h3>Order on WhatsApp</h3><p>Questions about size, fabric or stock? Message us any time on 03706047273.</p>
+          </div>
+          <div class="perk">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l2.5 5.3 5.8.7-4.3 4 1.1 5.7L12 16l-5.1 2.7L8 13 3.7 9l5.8-.7z"/></svg></div>
+            <h3>Premium Quality</h3><p>Fine fabrics, hand embroidery and finishing checked piece by piece.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- STORY + CONTACT -->
+      <section id="story">
+        <div class="wrap story">
+          <div class="frame"><img src="assets/img-9d320b1eb4c6.jpg" alt="Black and gold embroidered bridal gown from Nayab Collection" loading="lazy" /></div>
+          <div>
+            <div class="k" style="letter-spacing:.34em;text-transform:uppercase;font-size:.74rem;color:var(--gold)">Our Story</div>
+            <h2>Where Style Meets Sophistication</h2>
+            <div class="script">Thank you for being here</div>
+            <p>Step into elegance with Nayab Collection. Every suit is cut from premium fabric and finished with the kind of embroidery you notice across a room; every pair of shoes and every jewellery set is chosen to complete the look — never to compete with it.</p>
+            <p>From everyday grace to your biggest day, we dress the woman who walks in like she owns the moment.</p>
+            <div class="contact-rows" id="contact">
+              <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>Call / WhatsApp: <b id="storePhone">03706047273</b></span></div>
+              <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Chief Executive: <b>Danish Ali</b></span></div>
+              <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 8h11v9H3zM14 11h4l3 3v3h-7z"/><circle cx="7" cy="19" r="1.8"/><circle cx="17" cy="19" r="1.8"/></svg><span>Delivery: <b>All over Pakistan</b></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <h4>Nayab Collection</h4>
+            <p>Premium fashion wear — ladies suits, shoes, jewellery &amp; more. Step into elegance, where style meets sophistication.</p>
+            <p class="script" style="font-size:1.7rem;color:var(--gold);margin:6px 0 0">Wear Your Elegance</p>
+          </div>
+          <div>
+            <h4>Shop</h4>
+            <a href="#shop" onclick="filterCat('suits')">Ladies Suits</a>
+            <a href="#shop" onclick="filterCat('shoes')">Shoes</a>
+            <a href="#shop" onclick="filterCat('jewellery')">Jewellery</a>
+            <a href="#shop" onclick="filterCat('more')">&amp; More</a>
+          </div>
+          <div>
+            <h4>Help</h4>
+            <a href="#story">Our Story</a>
+            <a href="#contact">Contact Us</a>
+            <a href="https://wa.me/923706047273" target="_blank" rel="noopener">WhatsApp Us</a>
+            <a href="#" onclick="openAuth(event)">My Account</a>
+          </div>
+          <div>
+            <h4>Good to Know</h4>
+            <p>Free delivery over Rs 10,000 · Premium quality, checked piece by piece · Use code <b style="color:var(--gold-2)">WELCOME10</b> for 10% off your first order.</p>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <span>© 2026 Nayab Collection · Chief Executive Danish Ali · 03706047273</span>
+          <span>Thank You ♡</span>
+        </div>
+      </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/923706047273?text=Assalam-o-Alaikum!%20I%20have%20a%20question%20about%20Nayab%20Collection." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.7 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.5 0 .1 0 .4-.2.8z"/></svg>
+    </a>
+
+    <!-- BAG DRAWER -->
+    <div class="scrim" id="scrim" onclick="closeAll()"></div>
+    <aside class="drawer" id="bagDrawer" aria-label="Shopping bag">
+      <header>
+        <h3>Your Bag</h3>
+        <button class="x-btn" onclick="closeAll()" aria-label="Close bag">✕</button>
+      </header>
+      <div class="items" id="bagItems"></div>
+      <div class="foot">
+        <div class="promo-row">
+          <input id="promoInput" placeholder="Promo code (try WELCOME10)" aria-label="Promo code" />
+          <button onclick="applyPromo()">Apply</button>
+        </div>
+        <div class="promo-msg" id="promoMsg"></div>
+        <div class="tot-row"><span>Subtotal</span><span id="bagSubtotal">Rs 0</span></div>
+        <div class="tot-row" id="bagDiscountRow" style="display:none"><span>Discount</span><span id="bagDiscount">− Rs 0</span></div>
+        <div class="tot-row"><span>Delivery</span><span id="bagDelivery">Rs 300</span></div>
+        <div class="tot-row grand"><span>Total</span><span id="bagTotal">Rs 0</span></div>
+        <button class="btn btn-gold full" onclick="startCheckout()">Proceed to Checkout</button>
+        <button class="btn btn-ghost full" onclick="orderViaWhatsApp()">Order via WhatsApp</button>
+      </div>
+    </aside>
+
+    <!-- AUTH MODAL -->
+    <div class="modal" id="authModal">
+      <div class="box">
+        <button class="x-btn" onclick="closeAll()" aria-label="Close">✕</button>
+        <h3 id="authTitle">Welcome Back</h3>
+        <p class="sub" id="authSub">Sign in to check out faster and track your orders.</p>
+        <div class="tabs">
+          <button id="tabSignin" class="on" onclick="authTab('signin')">Sign In</button>
+          <button id="tabSignup" onclick="authTab('signup')">Create Account</button>
+        </div>
+        <div class="form-err" id="authErr"></div>
+        <form id="signinForm" onsubmit="doSignin(event)">
+          <div class="field"><label for="siEmail">Email</label><input id="siEmail" type="email" required placeholder="you@example.com" autocomplete="email" /></div>
+          <div class="field"><label for="siPass">Password</label><input id="siPass" type="password" required placeholder="Your password" autocomplete="current-password" /></div>
+          <button class="btn btn-gold full" type="submit">Sign In</button>
+        </form>
+        <form id="signupForm" style="display:none" onsubmit="doSignup(event)">
+          <div class="field"><label for="suName">Full Name</label><input id="suName" required placeholder="e.g. Ayesha Khan" autocomplete="name" /></div>
+          <div class="field"><label for="suEmail">Email</label><input id="suEmail" type="email" required placeholder="you@example.com" autocomplete="email" /></div>
+          <div class="field"><label for="suPhone">Phone (WhatsApp)</label><input id="suPhone" type="tel" required placeholder="03xx xxxxxxx" autocomplete="tel" /></div>
+          <div class="field"><label for="suPass">Password</label><input id="suPass" type="password" required minlength="6" placeholder="At least 6 characters" autocomplete="new-password" /></div>
+          <button class="btn btn-gold full" type="submit">Create My Account</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- QUICK VIEW MODAL -->
+    <div class="modal" id="qvModal">
+      <div class="box wide">
+        <button class="x-btn" onclick="closeAll()" aria-label="Close">✕</button>
+        <div class="qv-grid">
+          <div><img id="qvImg" src="assets/img-9d320b1eb4c6.jpg" alt="" /></div>
+          <div>
+            <div class="cat gold" id="qvCat" style="font-size:.74rem;letter-spacing:.22em;text-transform:uppercase"></div>
+            <h3 id="qvName" style="margin:6px 0"></h3>
+            <div class="price-row" style="margin:10px 0"><span class="price" id="qvPrice" style="font-size:1.4rem"></span><span class="was" id="qvWas"></span></div>
+            <p id="qvDesc" style="color:var(--ink-dim)"></p>
+            <div class="field"><label id="qvSizeLabel">Size</label><div class="size-row" id="qvSizes"></div></div>
+            <div class="field"><label>Quantity</label>
+              <span class="qty"><button type="button" onclick="qvQtyChange(-1)">−</button><span id="qvQty">1</span><button type="button" onclick="qvQtyChange(1)">+</button></span>
+              <span class="stock-note" id="qvStock" style="margin-left:10px"></span>
+            </div>
+            <button class="btn btn-gold full" id="qvAdd" onclick="qvAddToBag()">Add to Bag</button>
+            <button class="btn btn-ghost full" style="margin-top:10px" id="qvWish" onclick="qvToggleWish()">♡ Add to Wishlist</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHECKOUT VIEW -->
+    <div class="pageview" id="checkoutView">
+      <div class="pv-head"><div class="wrap">
+        <button class="back-btn" onclick="closePageViews()">← Continue Shopping</button>
+        <h2>Checkout</h2>
+      </div></div>
+      <div class="wrap pv-body">
+        <div class="co-grid">
+          <div class="panel">
+            <h3>Delivery Details</h3>
+            <div class="form-err" id="coErr"></div>
+            <form id="checkoutForm" onsubmit="placeOrder(event)">
+              <div class="admin-form">
+                <div class="field"><label for="coName">Full Name</label><input id="coName" required /></div>
+                <div class="field"><label for="coPhone">Phone (WhatsApp)</label><input id="coPhone" type="tel" required placeholder="03xx xxxxxxx" /></div>
+                <div class="field"><label for="coCity">City</label><input id="coCity" required placeholder="e.g. Lahore" /></div>
+                <div class="field"><label for="coArea">Area / Town</label><input id="coArea" placeholder="e.g. Gulberg III" /></div>
+                <div class="field full-row"><label for="coAddress">Complete Address</label><textarea id="coAddress" required placeholder="House, street, block, nearest landmark"></textarea></div>
+                <div class="field full-row"><label for="coNote">Order Note (optional)</label><input id="coNote" placeholder="Anything we should know?" /></div>
+              </div>
+              <h3 style="margin-top:8px">Payment Method</h3>
+              <div class="pay-opts">
+                <label class="pay-opt"><input type="radio" name="pay" value="JazzCash / EasyPaisa" checked /><span><b>JazzCash / EasyPaisa</b><span>We will WhatsApp you the account number to send payment after you order.</span></span></label>
+                <label class="pay-opt"><input type="radio" name="pay" value="Bank Transfer" /><span><b>Bank Transfer</b><span>We will WhatsApp you our bank details to transfer after you order.</span></span></label>
+              </div>
+              <button class="btn btn-gold full" type="submit" style="margin-top:20px">Place Order</button>
+            </form>
+          </div>
+          <div class="panel">
+            <h3>Order Summary</h3>
+            <div id="coSummary"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ORDER CONFIRMATION MODAL -->
+    <div class="modal" id="confirmModal">
+      <div class="box">
+        <div class="confirm-hero">
+          <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
+          <h3>Shukriya! Order Placed</h3>
+          <p class="sub" id="confirmText"></p>
+        </div>
+        <div id="confirmSummary" style="margin-bottom:16px"></div>
+        <a class="btn btn-gold full" id="confirmWa" href="#" target="_blank" rel="noopener">Confirm on WhatsApp</a>
+        <button class="btn btn-ghost full" style="margin-top:10px" onclick="closeAll()">Continue Shopping</button>
+      </div>
+    </div>
+
+    <!-- ACCOUNT VIEW -->
+    <div class="pageview" id="accountView">
+      <div class="pv-head"><div class="wrap">
+        <button class="back-btn" onclick="closePageViews()">← Back to Shop</button>
+        <h2>My Account</h2>
+      </div></div>
+      <div class="wrap pv-body">
+        <div class="acct-grid">
+          <div class="panel">
+            <h3 id="acctName">Guest</h3>
+            <p style="color:var(--ink-dim);margin:0 0 4px" id="acctEmail"></p>
+            <p style="color:var(--ink-dim);margin:0 0 18px" id="acctPhone"></p>
+            <button class="btn btn-ghost full" onclick="signOut()">Sign Out</button>
+          </div>
+          <div>
+            <div class="panel">
+              <h3>My Orders</h3>
+              <div id="myOrders"></div>
+            </div>
+            <div class="panel" style="margin-top:20px">
+              <h3>My Wishlist</h3>
+              <div id="myWishlist"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ADMIN GATE -->
+    <div class="modal" id="adminGate">
+      <div class="box" style="max-width:420px">
+        <button class="x-btn" onclick="closeAll()" aria-label="Close">✕</button>
+        <h3>Admin Access</h3>
+        <p class="sub">Enter the admin passcode to open the control panel.</p>
+        <div class="form-err" id="gateErr"></div>
+        <form onsubmit="checkGate(event)">
+          <div class="field"><label for="gatePass">Passcode</label><input id="gatePass" type="password" placeholder="Admin passcode" autocomplete="off" /></div>
+          <button class="btn btn-gold full" type="submit">Open Admin Panel</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- BAN MODAL -->
+    <div class="modal" id="banModal">
+      <div class="box" style="max-width:440px">
+        <button class="x-btn" onclick="closeAll()" aria-label="Close">✕</button>
+        <h3>Ban Customer</h3>
+        <p class="sub" id="banWho"></p>
+        <form onsubmit="confirmBan(event)">
+          <input type="hidden" id="banId" />
+          <div class="field"><label for="banReason">Reason (shown to the customer at sign-in)</label><input id="banReason" placeholder="e.g. Repeated fake orders" /></div>
+          <button class="btn btn-gold full" type="submit" style="background:var(--red);border-color:var(--red);color:#fff">Ban This Customer</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- ADMIN VIEW -->
+    <div class="pageview" id="adminView">
+      <div class="pv-head"><div class="wrap">
+        <button class="back-btn" onclick="closePageViews()">← Back to Store</button>
+        <h2>Admin Panel</h2>
+        <span style="margin-left:auto" class="status-pill">Owner · Danish Ali</span>
+      </div></div>
+      <div class="wrap pv-body">
+        <div class="admin-tabs" id="adminTabs">
+          <button class="on" data-atab="dash" onclick="adminTab('dash')">Dashboard</button>
+          <button data-atab="orders" onclick="adminTab('orders')">Orders</button>
+          <button data-atab="products" onclick="adminTab('products')">Products</button>
+          <button data-atab="customers" onclick="adminTab('customers')">Customers</button>
+          <button data-atab="promos" onclick="adminTab('promos')">Promo Codes</button>
+          <button data-atab="settings" onclick="adminTab('settings')">Store Settings</button>
+        </div>
+
+        <div id="atab-dash">
+          <div class="stat-grid">
+            <div class="stat"><b id="stRevenue">Rs 0</b><span>Total Revenue</span></div>
+            <div class="stat"><b id="stOrders">0</b><span>Total Orders</span></div>
+            <div class="stat"><b id="stCustomers">0</b><span>Customers</span></div>
+            <div class="stat"><b id="stProducts">0</b><span>Products Live</span></div>
+          </div>
+          <div class="panel"><h3>Recent Orders</h3><div id="dashOrders"></div></div>
+        </div>
+
+        <div id="atab-orders" style="display:none">
+          <div class="panel"><h3>All Orders</h3><div class="tbl-wrap"><table>
+            <thead><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Payment</th><th>Status</th><th></th></tr></thead>
+            <tbody id="adminOrdersBody"></tbody>
+          </table></div><p class="empty-note" id="noOrders" style="display:none">No orders yet. New orders will appear here the moment a customer checks out.</p></div>
+        </div>
+
+        <div id="atab-products" style="display:none">
+          <div class="panel" style="margin-bottom:20px">
+            <h3 id="prodFormTitle">Add a Product</h3>
+            <form id="prodForm" onsubmit="saveProduct(event)">
+              <input type="hidden" id="pfId" />
+              <div class="admin-form">
+                <div class="field"><label for="pfName">Product Name</label><input id="pfName" required /></div>
+                <div class="field"><label for="pfCat">Category</label>
+                  <select id="pfCat"><option value="suits">Ladies Suits</option><option value="shoes">Shoes</option><option value="jewellery">Jewellery</option><option value="more">&amp; More</option></select></div>
+                <div class="field"><label for="pfPrice">Price (Rs)</label><input id="pfPrice" type="number" min="0" required /></div>
+                <div class="field"><label for="pfWas">Compare-at Price (Rs, optional)</label><input id="pfWas" type="number" min="0" /></div>
+                <div class="field"><label for="pfStock">Stock</label><input id="pfStock" type="number" min="0" required /></div>
+                <div class="field"><label for="pfImg">Photo — starter image</label>
+                  <select id="pfImg"></select></div>
+                <div class="field"><label for="pfImgFile">Or upload a new photo</label><input id="pfImgFile" type="file" accept="image/*" /></div>
+                <div class="field"><label for="pfImgUrl">Or paste an image URL</label><input id="pfImgUrl" type="url" placeholder="https://…" /></div>
+                <div class="field full-row"><label for="pfDesc">Description</label><textarea id="pfDesc"></textarea></div>
+              </div>
+              <button class="btn btn-gold" type="submit">Save Product</button>
+              <button class="btn btn-ghost" type="button" id="pfCancel" style="display:none;margin-left:8px" onclick="resetProdForm()">Cancel Edit</button>
+            </form>
+          </div>
+          <div class="panel"><h3>Products</h3><div class="tbl-wrap"><table>
+            <thead><tr><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th></th></tr></thead>
+            <tbody id="adminProductsBody"></tbody>
+          </table></div></div>
+        </div>
+
+        <div id="atab-customers" style="display:none">
+          <div class="panel"><h3>Customers</h3>
+            <p style="color:var(--ink-dim);margin-top:0">Ban a customer to block their sign-in and ordering. Always note a reason — it is shown to them when they try to sign in.</p>
+            <div class="tbl-wrap"><table>
+            <thead><tr><th>Customer</th><th>Contact</th><th>Orders</th><th>Status</th><th></th></tr></thead>
+            <tbody id="adminUsersBody"></tbody>
+          </table></div></div>
+        </div>
+
+        <div id="atab-promos" style="display:none">
+          <div class="panel" style="margin-bottom:20px"><h3>Create Promo Code</h3>
+            <form onsubmit="savePromo(event)"><div class="admin-form">
+              <div class="field"><label for="prCode">Code</label><input id="prCode" required placeholder="e.g. EID20" style="text-transform:uppercase" /></div>
+              <div class="field"><label for="prOff">Discount %</label><input id="prOff" type="number" min="1" max="90" required /></div>
+            </div><button class="btn btn-gold" type="submit">Create Code</button></form>
+          </div>
+          <div class="panel"><h3>Active Codes</h3><div id="promoList"></div></div>
+        </div>
+
+        <div id="atab-settings" style="display:none">
+          <div class="panel"><h3>Store Settings</h3>
+            <form onsubmit="saveSettings(event)"><div class="admin-form">
+              <div class="field"><label for="setAnnounce">Announcement Bar Text</label><input id="setAnnounce" /></div>
+              <div class="field"><label for="setPhone">Store Phone / WhatsApp</label><input id="setPhone" /></div>
+              <div class="field"><label for="setFee">Delivery Fee (Rs)</label><input id="setFee" type="number" min="0" /></div>
+              <div class="field"><label for="setFree">Free Delivery Over (Rs)</label><input id="setFree" type="number" min="0" /></div>
+            <div class="field"><label for="setJazz">JazzCash Number</label><input id="setJazz" placeholder="03xx-xxxxxxx" /></div>
+            <div class="field"><label for="setEasy">EasyPaisa Number</label><input id="setEasy" placeholder="03xx-xxxxxxx" /></div>
+            <div class="field full-row"><label for="setBank">Bank Details (shown at checkout)</label><textarea id="setBank" placeholder="Bank name, account title, account number / IBAN"></textarea></div>
+            </div><button class="btn btn-gold" type="submit">Save Settings</button></form>
+            <p style="color:var(--ink-mute);font-size:.9rem;margin-top:16px">Note: this hosted version saves accounts, orders and products in Supabase, so every customer and the admin see the same data. Your bag and wishlist are still saved on this device only.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    
+
+    
+      <script src="js/config.js"></script>
+    <script src="js/seed.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
